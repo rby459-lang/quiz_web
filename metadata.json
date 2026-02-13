@@ -1,0 +1,7 @@
+{
+  "name": "Krishna AI Interview Coach",
+  "description": "A world-class AI-powered mock interview simulator that uses Gemini to provide real-time feedback and voice-based practice tailored to your resume and target job.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
